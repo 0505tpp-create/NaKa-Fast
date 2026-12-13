@@ -1,0 +1,11 @@
+{
+  "name": "NaKa Fast",
+  "short_name": "NaKa Fast",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7fa",
+  "theme_color": "#102b3f",
+  "description": "Hỗ trợ tính toán điện giải ngoại tuyến",
+  "icons": []
+}
